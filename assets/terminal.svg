@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 796" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" role="img" aria-label="A note sent in the terminal, the events it led to, and the question that waits for an answer"><rect width="904" height="796" rx="16" fill="#0f1012"/>
+<text y="38" xml:space="preserve"><tspan x="28.0" fill="#d5d8de">$ bun run play</tspan></text>
+<text y="82" xml:space="preserve"><tspan x="28.0" fill="#d5d8de">&gt; note</tspan></text>
+<text y="104" xml:space="preserve"><tspan x="46.1" fill="#828792">13</tspan><tspan x="82.2" fill="#f1efe8">Footbridge</tspan><tspan x="190.5" fill="#d5d8de">A reader wrote: “Two planks are missing from the footbridge on Mill Lane. I…</tspan></text>
+<text y="126" xml:space="preserve"><tspan x="46.1" fill="#828792">14</tspan><tspan x="100.2" fill="#f1efe8">Footbridge</tspan><tspan x="208.6" fill="#d5d8de">Stage: Looking into it</tspan><tspan x="425.3" fill="#828792">line 6</tspan></text>
+<text y="148" xml:space="preserve"><tspan x="46.1" fill="#828792">15</tspan><tspan x="100.2" fill="#f1efe8">Footbridge</tspan><tspan x="208.6" fill="#d5d8de">Called look-into-it</tspan><tspan x="398.2" fill="#828792">line 7</tspan></text>
+<text y="170" xml:space="preserve"><tspan x="46.1" fill="#828792">16</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#d5d8de">Asked Reporter: Write this up as a notice.</tspan></text>
+<text y="192" xml:space="preserve"><tspan x="46.1" fill="#828792">17</tspan><tspan x="136.4" fill="#f1efe8">Footbridge</tspan><tspan x="244.7" fill="#d5d8de">Reporter answered</tspan></text>
+<text y="214" xml:space="preserve"><tspan x="46.1" fill="#828792">18</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#d5d8de">Asked Second reader: Strike out what the note does not say.</tspan></text>
+<text y="236" xml:space="preserve"><tspan x="46.1" fill="#828792">19</tspan><tspan x="136.4" fill="#f1efe8">Footbridge</tspan><tspan x="244.7" fill="#d5d8de">Second reader answered, and struck out “The council has been told.”</tspan></text>
+<text y="258" xml:space="preserve"><tspan x="46.1" fill="#828792">20</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#d5d8de">look-into-it returned</tspan></text>
+<text y="280" xml:space="preserve"><tspan x="46.1" fill="#828792">21</tspan><tspan x="100.2" fill="#f1efe8">Footbridge</tspan><tspan x="208.6" fill="#d5d8de">Saved “Notice”</tspan><tspan x="353.1" fill="#828792">line 10</tspan></text>
+<text y="302" xml:space="preserve"><tspan x="46.1" fill="#828792">22</tspan><tspan x="100.2" fill="#f1efe8">Footbridge</tspan><tspan x="208.6" fill="#d5d8de">Stage: Waiting for the drill</tspan><tspan x="479.5" fill="#828792">line 14</tspan></text>
+<text y="324" xml:space="preserve"><tspan x="46.1" fill="#828792">23</tspan><tspan x="100.2" fill="#8fb8ff">Drill</tspan><tspan x="163.4" fill="#d5d8de">The Lantern wants the drill for the footbridge</tspan><tspan x="596.9" fill="#828792">line 15</tspan></text>
+<text y="346" xml:space="preserve"><tspan x="46.1" fill="#828792">24</tspan><tspan x="118.3" fill="#8fb8ff">Drill</tspan><tspan x="181.5" fill="#d5d8de">In line: the footbridge</tspan><tspan x="407.3" fill="#828792">line 8</tspan></text>
+<text y="368" xml:space="preserve"><tspan x="46.1" fill="#828792">Quiet. The drill is wanted. Type return.</tspan></text>
+<text y="390" xml:space="preserve"><tspan x="28.0" fill="#d5d8de">&gt; return</tspan></text>
+<text y="412" xml:space="preserve"><tspan x="46.1" fill="#828792">25</tspan><tspan x="82.2" fill="#8fb8ff">Drill</tspan><tspan x="145.4" fill="#d5d8de">Orla brought the drill back</tspan></text>
+<text y="434" xml:space="preserve"><tspan x="46.1" fill="#828792">26</tspan><tspan x="100.2" fill="#8fb8ff">Drill</tspan><tspan x="163.4" fill="#d5d8de">Where: Kept for the footbridge. In line: nobody</tspan><tspan x="605.9" fill="#828792">line 20</tspan></text>
+<text y="456" xml:space="preserve"><tspan x="46.1" fill="#828792">27</tspan><tspan x="100.2" fill="#f1efe8">Footbridge</tspan><tspan x="208.6" fill="#d5d8de">The shed is keeping the drill for you</tspan><tspan x="560.8" fill="#828792">line 21</tspan></text>
+<text y="478" xml:space="preserve"><tspan x="46.1" fill="#828792">28</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#d5d8de">Stage: Needs you</tspan><tspan x="389.2" fill="#828792">line 23</tspan></text>
+<text y="500" xml:space="preserve"><tspan x="46.1" fill="#828792">29</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#ffcf70">The drill is free. Print the notice?</tspan><tspan x="569.8" fill="#828792">line 24</tspan></text>
+<text y="544" xml:space="preserve"><tspan x="46.1" fill="#ffcf70">Needs you</tspan><tspan x="145.4" fill="#d5d8de">The drill is free. Print the notice?</tspan></text>
+<text y="566" xml:space="preserve"><tspan x="64.1" fill="#d5d8de">answer 1   Print it</tspan></text>
+<text y="588" xml:space="preserve"><tspan x="64.1" fill="#d5d8de">answer 2   Hold it</tspan></text>
+<text y="632" xml:space="preserve"><tspan x="28.0" fill="#d5d8de">&gt; answer 1</tspan></text>
+<text y="654" xml:space="preserve"><tspan x="46.1" fill="#828792">30</tspan><tspan x="136.4" fill="#f1efe8">Footbridge</tspan><tspan x="244.7" fill="#d5d8de">You answered: Print it</tspan></text>
+<text y="676" xml:space="preserve"><tspan x="46.1" fill="#828792">31</tspan><tspan x="118.3" fill="#f1efe8">Footbridge</tspan><tspan x="226.7" fill="#d5d8de">Stage: Printed</tspan><tspan x="371.1" fill="#828792">line 32</tspan></text>
+<text y="698" xml:space="preserve"><tspan x="46.1" fill="#828792">32</tspan><tspan x="118.3" fill="#ffcf70">Tomorrow</tspan><tspan x="208.6" fill="#d5d8de">The Lantern announced a repair: footbridge</tspan><tspan x="605.9" fill="#828792">line 33</tspan></text>
+<text y="720" xml:space="preserve"><tspan x="46.1" fill="#828792">33</tspan><tspan x="136.4" fill="#ffcf70">Tomorrow</tspan><tspan x="226.7" fill="#d5d8de">Saved “Tomorrow”</tspan><tspan x="389.2" fill="#828792">line 22</tspan></text>
+<text y="742" xml:space="preserve"><tspan x="46.1" fill="#828792">34</tspan><tspan x="136.4" fill="#ffcf70">Tomorrow</tspan><tspan x="226.7" fill="#d5d8de">Saturday: Footbridge</tspan><tspan x="425.3" fill="#828792">line 23</tspan></text>
+<text y="764" xml:space="preserve"><tspan x="46.1" fill="#828792">Quiet. Type note, mark, look or help.</tspan></text></svg>

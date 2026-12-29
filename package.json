@@ -1,0 +1,34 @@
+{
+  "name": "terrarium",
+  "version": "0.1.0",
+  "description": "A small runtime for programmable threads: work that keeps its place, reacts to events and wakes other work.",
+  "license": "MIT",
+  "author": "Idyllic Labs, Inc.",
+  "homepage": "https://idylliclabs.com/projects/terrarium",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idyllic-labs/terrarium.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./file": "./src/file.ts",
+    "./command": "./src/command.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "play": "bun examples/town/play.ts",
+    "jars": "bun examples/jars.ts",
+    "restart": "bun examples/restart.ts",
+    "own-agent": "bun examples/own-agent/run.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "programs": "bun scripts/programs.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0"
+  }
+}

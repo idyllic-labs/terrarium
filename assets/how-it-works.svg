@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" role="img" aria-label="An event arrives in the coffee jar's Thread in the Kitchen. The program of the jars sets how much is left and sends an event to a list in the Shop, whose own program adds coffee. Below, the log holds all eight events, with an arc from each to the event that caused it.">
+<rect width="880" height="560" rx="18" fill="#0f1012"/>
+<rect x="28" y="28" width="396" height="300" rx="18" fill="#17181c"/><rect x="456" y="28" width="396" height="300" rx="18" fill="#17181c"/>
+<g fill="#f1efe8" font-size="19"><text x="50" y="64">Kitchen</text><text x="478" y="64">Shop</text></g>
+<g fill="#8a8f98" font-size="14"><text x="138" y="64">a Machine</text><text x="536" y="64">a Machine</text></g>
+<g fill="#212127"><rect x="46" y="82" width="360" height="74" rx="12"/><rect x="474" y="82" width="360" height="74" rx="12"/><rect x="46" y="192" width="360" height="118" rx="12"/><rect x="474" y="192" width="360" height="118" rx="12"/></g>
+<g fill="#f1efe8"><text x="62" y="112">jars / coffee</text><text x="490" y="112">lists / saturday</text></g>
+<g fill="#a8e2f0" font-size="15"><text x="62" y="138">left: 0</text><text x="490" y="138">buy: ["coffee"]</text></g>
+<g fill="#8a8f98" font-size="14" text-anchor="end"><text x="392" y="112">a Thread</text><text x="820" y="112">a Thread</text></g>
+<g font-size="15"><text x="62" y="222" fill="#b9a4ff">"scoop.taken"</text><text x="80" y="248" fill="#d5d8de">set({ left })</text><text x="80" y="274" fill="#d5d8de">if (!left) send(…, "jar.empty")</text><text x="490" y="222" fill="#b9a4ff">"jar.empty"</text><text x="508" y="248" fill="#d5d8de">set({ buy: [...buy, what] })</text></g>
+<g fill="#8a8f98" font-size="14" text-anchor="end"><text x="392" y="222">the program</text><text x="820" y="222">the program</text></g>
+<g fill="none" stroke-width="2.5"><path d="M226 4 V74" stroke="#8fb8ff"/><path d="M130 156 V184" stroke="#6d727d"/><path d="M558 156 V184" stroke="#6d727d"/><path d="M380 270 H440 V119 H466" stroke="#ffcf70"/></g>
+<path d="M226 82 l-7 -12 h14Z" fill="#8fb8ff"/><path d="M130 192 l-6 -10 h12Z M558 192 l-6 -10 h12Z" fill="#6d727d"/><path d="M474 119 l-12 -7 v14Z" fill="#ffcf70"/>
+<text x="240" y="22" fill="#8fb8ff" font-size="14">scoop.taken, from outside</text>
+<rect x="28" y="352" width="824" height="180" rx="18" fill="#17181c"/>
+<text x="50" y="386" fill="#f1efe8" font-size="19">The log</text><text x="140" y="386" fill="#8a8f98" font-size="14">one line for each event, only ever added to</text>
+<g fill="none" stroke="#8fb8ff" stroke-width="2"><path d="M172 444 C172 412 366 412 366 444"/><path d="M269 444 C269 418 463 418 463 444"/><path d="M269 444 C269 404 560 404 560 444"/><path d="M269 444 C269 392 657 392 657 444"/><path d="M657 444 C657 418 754 418 754 444" stroke="#ffcf70"/></g>
+<g><circle cx="75" cy="456" r="13" fill="#2b2c33"/><circle cx="172" cy="456" r="13" fill="#8fb8ff"/><circle cx="269" cy="456" r="13" fill="#8fb8ff"/><circle cx="366" cy="456" r="13" fill="#2b2c33"/><circle cx="463" cy="456" r="13" fill="#2b2c33"/><circle cx="560" cy="456" r="13" fill="#2b2c33"/><circle cx="657" cy="456" r="13" fill="#ffcf70"/><circle cx="754" cy="456" r="13" fill="#2b2c33"/></g>
+<g font-size="14" text-anchor="middle"><g fill="#f1efe8"><text x="75" y="461">1</text><text x="366" y="461">4</text><text x="463" y="461">5</text><text x="560" y="461">6</text><text x="754" y="461">8</text></g><g fill="#15161a"><text x="172" y="461">2</text><text x="269" y="461">3</text><text x="657" y="461">7</text></g>
+<g fill="#a9adb6" font-size="14"><text x="75" y="492">coffee</text><text x="75" y="510">opened</text><text x="172" y="492">scoop</text><text x="172" y="510">taken</text><text x="269" y="492">scoop</text><text x="269" y="510">taken</text><text x="366" y="492">left: 1</text><text x="463" y="492">left: 0</text><text x="560" y="492">saturday</text><text x="560" y="510">opened</text><text x="657" y="492">jar</text><text x="657" y="510">empty</text><text x="754" y="492">buy:</text><text x="754" y="510">coffee</text></g></g>
+</svg>
